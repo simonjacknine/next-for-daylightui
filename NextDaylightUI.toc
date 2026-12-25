@@ -1,0 +1,17 @@
+## Interface: 16001
+## Title: NEXT! for DaylightUI
+## Category: Quests
+## Notes: Target quest objectives from the DaylightUI tracker with NEXT!.
+## Notes-deDE: Mit NEXT! Questziele direkt im DaylightUI-Tracker auswählen.
+## Author: jackNine
+## Version: @project-version@
+## X-AddonGazette: 1
+## Dependencies: QuestTargets, NextConnect
+## OptionalDeps: DaylightUI_Quests, DaylightUI
+
+#@non-debug@
+# GazetteProvider.lua
+#@end-non-debug@
+Common.lua
+Adapter.lua
+Plugin.lua

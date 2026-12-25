@@ -1,0 +1,36 @@
+{
+  "id": "daylightui",
+  "displayName": "NEXT! for DaylightUI",
+  "repository": "simonjacknine/next-for-daylightui",
+  "repositoryId": 1508705855,
+  "curseforgeProjectId": null,
+  "uploadStatus": "blocked",
+  "version": "1.0.0",
+  "channel": "alpha",
+  "versionScheme": "SemVer",
+  "tagPrefix": "v",
+  "artifactPrefix": "NextDaylightUI",
+  "directory": "NextDaylightUI",
+  "toc": "NextDaylightUI.toc",
+  "runtime": ["Common.lua", "Adapter.lua", "Plugin.lua"],
+  "generated": ["GazetteProvider.lua"],
+  "licenses": ["LICENSE"],
+  "assets": [],
+  "requiredProductIds": ["core", "connect"],
+  "requiredDependencies": {
+    "core": {"directory": "QuestTargets", "curseforgeProjectId": 1709717, "slug": "next"},
+    "connect": {"directory": "NextConnect", "curseforgeProjectId": null, "slug": null}
+  },
+  "host": "DaylightUI_Quests",
+  "hostAliases": ["DaylightUI"],
+  "apiExports": {},
+  "apiRequires": {"connect": {"major": 1, "minMinor": 0}},
+  "requiredCapabilities": ["trackerOverlay"],
+  "optionalDependencies": ["addon-gazette"],
+  "flavors": {
+    "Forever": {"build": "1.60.1.71619", "interface": 16001, "gameVersionTypeID": 88568}
+  },
+  "changelog": "CHANGELOG.md",
+  "locales": ["deDE", "enUS", "esES", "esMX", "frFR", "itIT", "jaJP", "koKR", "ptBR", "ruRU", "trTR", "zhCN", "zhTW"],
+  "tests": ["runtime", "compatibility", "localization", "release"]
+}
