@@ -13,5 +13,5 @@ end
 handle = api.RegisterPlugin({
     id=id, logicalSourceId="tracker:daylightui", title="DaylightUI",
     version="1.0.0", apiMajor=1, minApiMinor=0,
-    upstream={"DaylightUI_Quests", "DaylightUI"}, interfaces={16001}, capabilities={"trackerOverlay"},
+    upstream={"DaylightUI_Quests", "DaylightUI"}, interfaces={16001, 120107}, capabilities={"trackerOverlay"},
 }, NS.Tracker)

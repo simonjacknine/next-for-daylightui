@@ -4,5 +4,5 @@
 
 ### Important
 
-- Installiere für die Vorschau in WoW Forever **NEXT! 2.0** und **NEXT! Connect** zusammen mit diesem Plugin.
+- Installiere **NEXT! 2.0** und **NEXT! Connect** zusammen mit diesem Plugin. (WoW Forever, Retail)
 - Mit aktivem **DaylightUI** kannst du Questziele direkt im Tracker auswählen.

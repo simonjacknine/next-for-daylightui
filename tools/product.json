@@ -28,7 +28,8 @@
   "requiredCapabilities": ["trackerOverlay"],
   "optionalDependencies": ["addon-gazette"],
   "flavors": {
-    "Forever": {"build": "1.60.1.71619", "interface": 16001, "gameVersionTypeID": 88568}
+    "Forever": {"build": "1.60.1.71619", "interface": 16001, "gameVersionTypeID": 88568},
+    "Retail": {"build": "12.1.7.71586", "interface": 120107, "gameVersionTypeID": 517}
   },
   "changelog": "CHANGELOG.md",
   "locales": ["deDE", "enUS", "esES", "esMX", "frFR", "itIT", "jaJP", "koKR", "ptBR", "ruRU", "trTR", "zhCN", "zhTW"],

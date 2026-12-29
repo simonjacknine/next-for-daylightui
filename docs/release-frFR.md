@@ -4,5 +4,5 @@
 
 ### Important
 
-- Pour essayer ce plugin dans WoW Forever, installez-le avec **NEXT! 2.0** et **NEXT! Connect**.
+- Installez **NEXT! 2.0** et **NEXT! Connect** avec ce plugin. (WoW Forever, Retail)
 - Activez **DaylightUI** pour cibler les objectifs de quête depuis son panneau de suivi.

@@ -4,5 +4,5 @@
 
 ### Important
 
-- 要在 WoW Forever 中试用此插件，请同时安装 **NEXT! 2.0** 和 **NEXT! Connect**。
+- 请一并安装 **NEXT! 2.0**、**NEXT! Connect** 和此插件。 (WoW Forever, Retail)
 - 启用 **DaylightUI** 后，即可直接从任务追踪栏中选中任务目标。

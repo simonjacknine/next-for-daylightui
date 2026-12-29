@@ -1,6 +1,6 @@
 # NEXT! for DaylightUI release runbook
 
-**1.0.0 is a local WoW Forever alpha. Publication is blocked.** Both this plugin
+**1.0.0 is a local multi-client alpha. Publication is blocked.** Both this plugin
 and Connect lack confirmed CurseForge project IDs. The [product manifest](../tools/product.json)
 owns this repository's release configuration. It has no build dependency on another
 NEXT! checkout.
@@ -34,9 +34,7 @@ Preview ZIP timestamps can differ between runs.
 - Use an isolated profile. Back up the addon folders and SavedVariables.
   Extract each verified ZIP under `Interface/AddOns`. This plugin contributes
   only `NextDaylightUI/`. Restore the complete backup with WoW closed to roll back.
-- Target WoW Forever 1.60.1.71619, Interface 16001. The
-  [BigWigs game version type](https://github.com/BigWigsMods/packager/blob/01e8631a69c69d7654c788d152630d5fed9e3812/release.sh#L2909)
-  is 88568. The publisher requires one matching file version ID for 1.60.1.
+- Target WoW Forever, Retail. Resolve one unique CurseForge file version per client in `tools/product.json`. Block the upload if any version is missing or ambiguous.
 - Require NEXT! 2.0 (`QuestTargets`) and NEXT! Connect 1.0 (`NextConnect`).
   The plugin uses Connect API 1.0 and `trackerOverlay`. An unavailable host or
   incompatible API must leave the integration inactive.
@@ -81,13 +79,13 @@ attached assets. Drafts, prereleases, RC and hotfix suffixes cannot publish.
 Use the next patch version for fixes. Never create a dummy release.
 
 The build checks the event commit, prepares English `RELEASE.md`, generates
-the provider and verifies the BigWigs `-forever.zip` archive. The Actions
+the provider and verifies the BigWigs `.zip` archive. The Actions
 artifact contains the unchanged ZIP under its distribution name, selected
 notes and `SHA256SUMS.txt`. Run `sha256sum --check SHA256SUMS.txt` in the bundle.
 
 The separate publisher validates the same artifact against Gazette's digest
 and optional relation, checks the notes digest, release and tag, and reserves
-`refs/tags/curseforge/vX.Y.Z/Forever` once. Protect these refs against changes.
+`refs/tags/curseforge/vX.Y.Z/All` once. Protect these refs against changes.
 It verifies GitHub attachment digests before sending one upload. The
 `curseforge.json` receipt records the file ID, commit, tag, repository,
 relations and digest. On timeout, conflict or missing receipt, stop and check

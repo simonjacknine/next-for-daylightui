@@ -4,5 +4,5 @@
 
 ### Important
 
-- Para probar este complemento en WoW Forever, instálalo junto con **NEXT! 2.0** y **NEXT! Connect**.
+- Instala **NEXT! 2.0** y **NEXT! Connect** junto con este complemento. (WoW Forever, Retail)
 - Activa **DaylightUI** para seleccionar objetivos de misión desde su rastreador.

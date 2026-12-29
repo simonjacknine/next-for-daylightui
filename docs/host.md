@@ -1,6 +1,10 @@
 # DaylightUI quest title slots
 
-Enable **DaylightUI** and **DaylightUI_Quests** 2.6.1 or later on WoW Forever 16001. The Quests module must be displaying its own tracker. Connect controls plugin activation. Core owns the secure buttons, actions, tooltips and focus marks.
+Enable **DaylightUI** and **DaylightUI_Quests** 2.6.1 or later. The Quests module must be displaying its own tracker. Connect controls plugin activation. Core owns the secure buttons, actions, tooltips and focus marks.
+
+**Client preview** · WoW Forever, Retail. The [manifest](../tools/product.json) pins the tested interface numbers. Verify the host in game before release.
+
+[DaylightUI_Quests 3.1](https://github.com/dayightt/DaylightUI/blob/3f5e4ed3eae155febff8b2123876f86e8819dc7a/DaylightUI_Quests/DaylightUI_Quests.toc) lists 120107 and 16001. Use the matching DaylightUI and Quests module together. Retail tests use 3.1.
 
 ## Host contract
 

@@ -4,5 +4,5 @@
 
 ### Important
 
-- For the WoW Forever preview, install **NEXT! 2.0** and **NEXT! Connect** alongside this plugin.
+- Install **NEXT! 2.0** and **NEXT! Connect** alongside this plugin. (WoW Forever, Retail)
 - Enable **DaylightUI** to target quest objectives directly from its tracker.

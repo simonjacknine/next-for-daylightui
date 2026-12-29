@@ -4,5 +4,5 @@
 
 ### Important
 
-- Para testar este plugin no WoW Forever, instale-o junto com **NEXT! 2.0** e **NEXT! Connect**.
+- Instale **NEXT! 2.0** e **NEXT! Connect** junto com este plugin. (WoW Forever, Retail)
 - Ative o **DaylightUI** para selecionar alvos de missão diretamente no rastreador.

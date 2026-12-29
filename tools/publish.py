@@ -120,7 +120,7 @@ def send(p, tag, sha, release_id, assets, relation):
                 "GitHub asset digest missing or incorrect")
 
     # Atomic create, never update or remove. A timeout may mean CF accepted the file.
-    ref = f"refs/tags/curseforge/{tag}/Forever"
+    ref = f"refs/tags/curseforge/{tag}/All"
     request(GITHUB, f"{BASE}/git/refs", json.dumps({"ref": ref, "sha": sha}).encode())
     for name, data in assets.items():
         attach(name, data)
